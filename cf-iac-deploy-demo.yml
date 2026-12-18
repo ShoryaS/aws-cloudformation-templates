@@ -4,7 +4,6 @@ parameters:
   KeyName: cf-iac-demo-key
   InstanceType: t3.small
   SSHLocation: 90.240.191.48/32
-  Subnets: subnet-0480db131923c6cc0
-
+  Subnets: subnet-0e922579ea6d8fcf3
 
 tags: {}
