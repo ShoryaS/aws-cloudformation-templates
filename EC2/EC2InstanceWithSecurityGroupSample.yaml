@@ -84,7 +84,6 @@ Resources:
   EC2Instance:
     Type: AWS::EC2::Instance
     Properties:
-      InstanceName: !Ref InstanceName
       InstanceType: !Ref InstanceType
       SubnetId: !Select
         - 0
@@ -93,6 +92,10 @@ Resources:
         - !GetAtt InstanceSecurityGroup.GroupId
       KeyName: !Ref KeyName
       ImageId: !Ref LatestAmiId
+
+      Tags:
+        - Key: Name
+          Value: !Ref InstanceName
 
   InstanceSecurityGroup:
     Type: AWS::EC2::SecurityGroup
