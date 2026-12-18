@@ -79,6 +79,7 @@ Resources:
   EC2Instance:
     Type: AWS::EC2::Instance
     Properties:
+      Name: !Ref Name
       InstanceType: !Ref InstanceType
       SubnetId: !Select
         - 0
