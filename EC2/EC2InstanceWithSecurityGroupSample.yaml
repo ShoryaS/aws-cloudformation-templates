@@ -6,6 +6,11 @@ Metadata:
   License: Apache-2.0
 
 Parameters:
+  InstanceName:
+    Description: Name tag for the EC2 instance
+    Type: String
+    Default: cf-iac-demo
+    
   KeyName:
     Description: Name of an existing EC2 KeyPair to enable SSH access to the instance
     Type: AWS::EC2::KeyPair::KeyName
@@ -79,7 +84,7 @@ Resources:
   EC2Instance:
     Type: AWS::EC2::Instance
     Properties:
-      Name: !Ref Name
+      InstanceName: !Ref InstanceName
       InstanceType: !Ref InstanceType
       SubnetId: !Select
         - 0
