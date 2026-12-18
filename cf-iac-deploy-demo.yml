@@ -1,3 +1,9 @@
 template-file-path: EC2/EC2InstanceWithSecurityGroupSample.yaml
-parameters: {}
+
+parameters:
+  KeyName: cf-iac-demo-key
+  InstanceType: t3.small
+  SSHLocation: 10.0.0.0/24
+  Subnets: demo-public-subnet
+
 tags: {}
