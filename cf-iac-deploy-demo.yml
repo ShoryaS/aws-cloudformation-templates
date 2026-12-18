@@ -5,6 +5,6 @@ parameters:
   InstanceType: t3.small
   SSHLocation: 90.240.191.48/32
   Subnets: subnet-0e922579ea6d8fcf3
-  Name: cf-iac-demo
+  InstanceName: cf-iac-demo
 
 tags: {}
