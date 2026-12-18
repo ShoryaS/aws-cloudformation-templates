@@ -108,11 +108,7 @@ Resources:
           ToPort: 22
           CidrIp: !Ref SSHLocation
 
-Outputs:
-  Name:
-    Description: Name of the newly created EC2 instance
-    Value: !Ref Name
-    
+Outputs:    
   InstanceId:
     Description: InstanceId of the newly created EC2 instance
     Value: !Ref EC2Instance
