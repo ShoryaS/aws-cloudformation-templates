@@ -8,7 +8,7 @@ Metadata:
 Parameters:
   KeyName:
     Description: Name of an existing EC2 KeyPair to enable SSH access to the instance
-    Type: AWS::EC2::KeyPair::KeyName
+    Type: AWS::EC2::KeyPair::cf-iac-demo-key
     ConstraintDescription: must be the name of an existing EC2 KeyPair.
 
   InstanceType:
@@ -73,7 +73,7 @@ Parameters:
     Default: /aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2
 
   Subnets:
-    Type: List<AWS::EC2::Subnet::Id>
+    Type: List<AWS::EC2::demo-public-subnet>
 
 Resources:
   EC2Instance:
