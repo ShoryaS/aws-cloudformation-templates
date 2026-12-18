@@ -103,6 +103,10 @@ Resources:
           CidrIp: !Ref SSHLocation
 
 Outputs:
+    Name:
+    Description: Name of the newly created EC2 instance
+    Value: !Ref Name
+    
   InstanceId:
     Description: InstanceId of the newly created EC2 instance
     Value: !Ref EC2Instance
